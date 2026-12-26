@@ -1,8 +1,1 @@
-{
-  "name": "Snowfall",
-  "description": "Snow effect over the chat.",
-  "authors": [{ "name": "Duy0920" }],
-  "main": "index.js",
-  "hash": "snowfall-v1",
-  "vendetta": { "icon": "ic_sparkle" }
-}
+{"name":"Snowfall","description":"Snow effect over the chat.","authors":[{"name":"Duy0920"}],"main":"index.js","hash":"snowfall-v1"}
