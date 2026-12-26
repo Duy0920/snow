@@ -1,8 +1,8 @@
 {
   "name": "Snowfall",
-  "description": "Hiệu ứng tuyết rơi phủ lên khung chat.",
-  "authors": [{ "name": "ban-dien-ten-vao-day" }],
+  "description": "Snow effect over the chat.",
+  "authors": [{ "name": "Duy0920" }],
   "main": "index.js",
-  "hash": "snowfall-v1"
+  "hash": "snowfall-v1",
   "vendetta": { "icon": "ic_sparkle" }
 }
