@@ -3,5 +3,6 @@
   "description": "Hiệu ứng tuyết rơi phủ lên khung chat.",
   "authors": [{ "name": "ban-dien-ten-vao-day" }],
   "main": "index.js",
+  "hash": "snowfall-v1"
   "vendetta": { "icon": "ic_sparkle" }
 }
